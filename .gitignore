@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# repo-pulse digest history (MCP server, phase 6) and generated digests
+.pulse/
+pulse.md
+
+# Python (agent SDK, MCP server)
+__pycache__/
+*.pyc
+.venv/
