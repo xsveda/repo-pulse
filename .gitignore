@@ -1,7 +1,18 @@
 # macOS
 .DS_Store
 
-# repo-pulse digest history (MCP server, phase 6) and generated digests
+# IntelliJ Idea
+*.iml
+.idea/*
+!.idea/codeStyles
+!.idea/dictionaries
+!.idea/fileTemplates
+!.idea/file.template.settings.xml
+!.idea/inspectionProfiles
+!.idea/codeInsightSettings.xml
+!.idea/encodings.xml
+
+# repo-pulse digest history (MCP server) and generated digests
 .pulse/
 pulse.md
 
